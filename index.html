@@ -147,7 +147,7 @@
       .then((text) => {
         knowledgeBase = text.trim();
         statusBadge.textContent = knowledgeBase
-          ? "Knowledge base loaded and ready"
+          ? "Ready"
           : "knowledge.txt is currently empty";
       })
       .catch((err) => {
