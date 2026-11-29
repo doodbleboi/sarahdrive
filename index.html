@@ -59,6 +59,14 @@
       margin-bottom: 16px;
     }
 
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
     .status-badge {
       display: inline-block;
       font-size: 0.85rem;
@@ -67,7 +75,17 @@
       background: #eff6ff;
       color: #1d4ed8;
       border: 1px solid #bfdbfe;
-      margin-bottom: 24px;
+    }
+
+    .notebook-link {
+      font-size: 0.85rem;
+      color: #2563eb;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .notebook-link:hover {
+      text-decoration: underline;
     }
 
     /* Centered Chat Widget */
@@ -110,7 +128,18 @@
   <div class="container">
     <h1>How Old Was That Cat</h1>
     <p>Welcome. How Old Was That Cat</p>
-    <span id="kb-status" class="status-badge">Loading knowledge base...</span>
+
+    <div class="meta-row">
+      <span id="kb-status" class="status-badge">Loading knowledge base...</span>
+      <a
+        class="notebook-link"
+        href="https://notebook.google.com/notebook/bbdd84e1-3ec3-4629-8851-2dffd00c7eab"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Open Source Notebook ↗
+      </a>
+    </div>
 
     <!-- Centered Chat Widget -->
     <div id="chat-widget">
@@ -166,7 +195,6 @@
       chatToggle.textContent = isHidden ? "—" : "+";
     });
 
-    // Strip asterisks and common Markdown syntax so replies stay plain text
     function stripFormatting(text) {
       return text
         .replace(/\*\*/g, "")
@@ -213,7 +241,6 @@
       input.value = "";
       const loadingMsg = addMessage("Thinking...", false);
 
-      // Ask the model directly for plain text with no Markdown symbols
       const plainTextKnowledge = `Respond in plain text only. Do NOT use asterisks, bolding, italics, bullet points, or Markdown formatting.\n\n${knowledgeBase}`;
 
       try {
@@ -225,9 +252,9 @@
 
         const data = await response.json();
         if (!response.ok || data.error) {
-          loadingMsg.textContent = `Error: ${data.error || "Request failed."}`;
+          loadingMsg.textContent = `Error: ${data.error || "I don't know, I'm too stupid"}`;
         } else {
-          loadingMsg.textContent = stripFormatting(data.reply || "No response returned.");
+          loadingMsg.textContent = stripFormatting(data.reply || "I don't know, I'm too stupid");
         }
       } catch (err) {
         loadingMsg.textContent = "Network error reaching the chat service.";
