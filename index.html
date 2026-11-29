@@ -83,10 +83,10 @@
       overflow: hidden;
     }
 
-    /* Corner GIF */
+    /* Top-Left Corner GIF */
     #corner-gif {
       position: fixed;
-      bottom: 20px;
+      top: 20px;
       left: 20px;
       width: 110px;
       height: 110px;
@@ -100,6 +100,13 @@
   </style>
 </head>
 <body>
+  <!-- Top-Left Corner Animated GIF -->
+  <img
+    id="corner-gif"
+    src="https://raw.githubusercontent.com/doodbleboi/sarahdrive/main/source.gif"
+    alt="Cat animation"
+  />
+
   <div class="container">
     <h1>How Old Was That Cat</h1>
     <p>Welcome. How Old Was That Cat</p>
@@ -126,13 +133,6 @@
       </div>
     </div>
   </div>
-
-  <!-- Corner Animated GIF -->
-  <img
-    id="corner-gif"
-    src="https://raw.githubusercontent.com/doodbleboi/sarahdrive/main/source.gif"
-    alt="Cat animation"
-  />
 
   <script>
     const PROXY_URL = "https://sarahdrive-chat.raveonette85.workers.dev";
@@ -166,9 +166,21 @@
       chatToggle.textContent = isHidden ? "—" : "+";
     });
 
+    // Strip asterisks and common Markdown syntax so replies stay plain text
+    function stripFormatting(text) {
+      return text
+        .replace(/\*\*/g, "")
+        .replace(/\*/g, "")
+        .replace(/__/g, "")
+        .replace(/`/g, "")
+        .replace(/^#{1,6}\s+/gm, "")
+        .replace(/^\s*[-+]\s+/gm, "")
+        .trim();
+    }
+
     function addMessage(text, isUser) {
       const msgDiv = document.createElement("div");
-      msgDiv.textContent = text;
+      msgDiv.textContent = isUser ? text : stripFormatting(text);
       msgDiv.style.padding = "9px 12px";
       msgDiv.style.borderRadius = "8px";
       msgDiv.style.maxWidth = "85%";
@@ -201,18 +213,21 @@
       input.value = "";
       const loadingMsg = addMessage("Thinking...", false);
 
+      // Ask the model directly for plain text with no Markdown symbols
+      const plainTextKnowledge = `Respond in plain text only. Do NOT use asterisks, bolding, italics, bullet points, or Markdown formatting.\n\n${knowledgeBase}`;
+
       try {
         const response = await fetch(PROXY_URL, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ question, knowledgeBase })
+          body: JSON.stringify({ question, knowledgeBase: plainTextKnowledge })
         });
 
         const data = await response.json();
         if (!response.ok || data.error) {
           loadingMsg.textContent = `Error: ${data.error || "Request failed."}`;
         } else {
-          loadingMsg.textContent = data.reply || "No response returned.";
+          loadingMsg.textContent = stripFormatting(data.reply || "No response returned.");
         }
       } catch (err) {
         loadingMsg.textContent = "Network error reaching the chat service.";
