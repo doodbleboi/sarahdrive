@@ -11,15 +11,15 @@
 
   <!-- Link Preview / Open Graph Tags (Discord, iMessage, Slack, Facebook, etc.) -->
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://doodbleboi.github.io/sarahdrive/" />
+  <meta property="og:url" content="https://drjeckyllsbooks.pp.ua/" />
   <meta property="og:title" content="How Old Was That Cat" />
-  <meta property="og:description" content="How Old Was That Cat" />
+  <meta property="og:description" content="Dr. Jeckyll's Book-a-holics Book Club — November 2026 at Dr. Jeckyll's Beer Lab" />
   <meta property="og:image" content="https://raw.githubusercontent.com/doodbleboi/sarahdrive/main/source.gif" />
 
   <!-- Twitter / X Preview Card Tags -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="How Old Was That Cat" />
-  <meta name="twitter:description" content="How Old Was That Cat" />
+  <meta name="twitter:description" content="Dr. Jeckyll's Book-a-holics Book Club — November 2026 at Dr. Jeckyll's Beer Lab" />
   <meta name="twitter:image" content="https://raw.githubusercontent.com/doodbleboi/sarahdrive/main/source.gif" />
 
   <style>
@@ -47,16 +47,30 @@
       box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
     }
 
+    .club-tag {
+      font-size: 0.78rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #64748b;
+      margin-bottom: 6px;
+    }
+
     h1 {
       font-size: 1.85rem;
       font-weight: 700;
       color: #0f172a;
-      margin-bottom: 12px;
+      margin-bottom: 8px;
     }
 
     p {
       color: #475569;
-      margin-bottom: 16px;
+      margin-bottom: 10px;
+    }
+
+    .subtle-note {
+      font-size: 0.85rem;
+      color: #64748b;
+      margin-bottom: 18px;
     }
 
     .meta-row {
@@ -101,6 +115,33 @@
       overflow: hidden;
     }
 
+    .sample-prompts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding: 10px 14px;
+      background: #f8fafc;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    .sample-btn {
+      font-size: 12px;
+      background: #ffffff;
+      color: #1e293b;
+      border: 1px solid #cbd5e1;
+      border-radius: 999px;
+      padding: 5px 10px;
+      cursor: pointer;
+      text-align: left;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .sample-btn:hover {
+      background: #eff6ff;
+      border-color: #93c5fd;
+      color: #1d4ed8;
+    }
+
     /* Top-Left Corner GIF */
     #corner-gif {
       position: fixed;
@@ -126,8 +167,10 @@
   />
 
   <div class="container">
+    <div class="club-tag">Dr. Jeckyll's "Book-a-holics" Book Club · November 29, 2026</div>
     <h1>How Old Was That Cat</h1>
-    <p>Welcome. An Open Source Guide to Rmma Straub's book "This Time Tomorrow"</p>
+    <p>This Time Tomorrow by Emma Straub · Hosted at Dr. Jeckyll's Beer Lab in Pantego, TX.</p>
+    <p class="subtle-note">No 3:00 a.m. potting shed required—ask the assistant below anything from our book notes.</p>
 
     <div class="meta-row">
       <span id="kb-status" class="status-badge">Loading knowledge base...</span>
@@ -144,14 +187,20 @@
     <!-- Centered Chat Widget -->
     <div id="chat-widget">
       <div style="background: #0f172a; color: #ffffff; padding: 12px 16px; font-weight: 600; display: flex; justify-content: space-between; align-items: center;">
-        <span>Site Assistant</span>
+        <span>Book-a-holics Assistant</span>
         <button id="chat-toggle" type="button" aria-label="Minimize chat" style="background: none; border: none; color: #ffffff; cursor: pointer; font-size: 18px; line-height: 1; padding: 0 4px;">—</button>
       </div>
 
-      <div id="chat-body" style="display: flex; flex-direction: column; height: 380px;">
+      <div id="chat-body" style="display: flex; flex-direction: column; height: 410px;">
+        <div class="sample-prompts" aria-label="Sample book club questions">
+          <button type="button" class="sample-btn" data-question="How old was Ursula the cat across the timeline?">How old was Ursula the cat?</button>
+          <button type="button" class="sample-btn" data-question="What are the rules of the Pomander Walk time travel portal?">Portal rules</button>
+          <button type="button" class="sample-btn" data-question="How does This Time Tomorrow connect to Emma and Peter Straub's real lives?">Emma &amp; Peter Straub</button>
+        </div>
+
         <div id="chat-messages" style="flex: 1; padding: 14px; overflow-y: auto; font-size: 14px; line-height: 1.45; display: flex; flex-direction: column; gap: 10px;">
           <div style="background: #f1f5f9; color: #0f172a; padding: 9px 12px; border-radius: 8px; align-self: flex-start;">
-            Ask how old the cat was
+            Ask me anything about This Time Tomorrow or click a sample question above!
           </div>
         </div>
 
@@ -176,7 +225,7 @@
       .then((text) => {
         knowledgeBase = text.trim();
         statusBadge.textContent = knowledgeBase
-          ? "Ready"
+          ? "Knowledge base loaded and ready"
           : "knowledge.txt is currently empty";
       })
       .catch((err) => {
@@ -231,14 +280,15 @@
       return msgDiv;
     }
 
-    document.getElementById("chat-form").addEventListener("submit", async (e) => {
-      e.preventDefault();
-      const input = document.getElementById("chat-input");
-      const question = input.value.trim();
-      if (!question) return;
+    const chatForm = document.getElementById("chat-form");
+    const chatInput = document.getElementById("chat-input");
 
-      addMessage(question, true);
-      input.value = "";
+    async function askQuestion(question) {
+      const cleaned = question.trim();
+      if (!cleaned) return;
+
+      addMessage(cleaned, true);
+      chatInput.value = "";
       const loadingMsg = addMessage("Thinking...", false);
 
       const plainTextKnowledge = `Respond in plain text only. Do NOT use asterisks, bolding, italics, bullet points, or Markdown formatting.\n\n${knowledgeBase}`;
@@ -247,18 +297,31 @@
         const response = await fetch(PROXY_URL, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ question, knowledgeBase: plainTextKnowledge })
+          body: JSON.stringify({ question: cleaned, knowledgeBase: plainTextKnowledge })
         });
 
         const data = await response.json();
         if (!response.ok || data.error) {
-          loadingMsg.textContent = `Error: ${data.error || "I don't know, I'm too stupid"}`;
+          loadingMsg.textContent = `Error: ${data.error || "Request failed."}`;
         } else {
-          loadingMsg.textContent = stripFormatting(data.reply || "I don't know, I'm too stupid");
+          loadingMsg.textContent = stripFormatting(data.reply || "No response returned.");
         }
       } catch (err) {
         loadingMsg.textContent = "Network error reaching the chat service.";
       }
+    }
+
+    chatForm.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      await askQuestion(chatInput.value);
+    });
+
+    document.querySelectorAll(".sample-btn").forEach((btn) => {
+      btn.addEventListener("click", async () => {
+        const sample = btn.getAttribute("data-question") || "";
+        chatInput.value = sample;
+        await askQuestion(sample);
+      });
     });
   </script>
 </body>
