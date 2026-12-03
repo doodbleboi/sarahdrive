@@ -1,72 +1,70 @@
 <book_club_context>
-# CONTEXT: DR. JECKYLL'S BOOK-A-HOLICS BOOK CLUB
-
 <meeting_details>
-- **Book Club Name:** Dr. Jeckyll's "Book-a-holics" Book Club
-- **Venue:** Dr. Jeckyll's Beer Lab (Pantego, Texas)
-- **Date:** Sunday, December 27, 2026
-- **Time:** 6:00 PM CST
+Book Club Name: Dr. Jeckyll's "Book-a-holics" Book Club
+Venue: Dr. Jeckyll's Beer Lab (Pantego, Texas)
+Date: Sunday, December 27, 2026
+Time: 6:00 PM CST
 </meeting_details>
 
 <book_metadata>
-- **Title:** *The Christmas Stocking Murders*
-- **Cover Tagline:** "'Tis the season to solve a mystery..."
-- **Author:** Denzil Meyrick
-- **Series:** Frank Grasby Mystery (Book 2 / Volume 2)
-- **Genre:** Historical Crime Fiction / Cozy Mystery
-- **Language:** English
+Title: The Christmas Stocking Murders
+Cover Tagline: 'Tis the season to solve a mystery...
+Author: Denzil Meyrick
+Series: Frank Grasby Mystery, Book 2 (Volume 2)
+Genre: Historical Crime Fiction / Cozy Mystery
+Language: English
 </book_metadata>
 
 <editions>
-### Edition 1: Original UK Hardcover (First Edition)
-- **Format:** Hardcover
-- **Publisher:** Bantam (Imprint of Transworld Publishers / Penguin Random House UK)
-- **Location:** London, United Kingdom
-- **Release Date:** 2024-11-07
-- **Page Count:** 368 pages
-- **Dimensions & Weight:** 6.38 x 1.34 x 9.53 in (576 g)
-- **ISBN-13:** 978-0857506399 (978-0-85750-639-9)
-- **ISBN-10:** 0857506390
+Edition 1 — Original UK Hardcover (First Edition)
+Format: Hardcover
+Publisher: Bantam (Imprint of Transworld Publishers / Penguin Random House UK)
+Location: London, United Kingdom
+Release Date: November 7, 2024 (2024-11-07)
+Page Count: 368 pages
+Dimensions & Weight: 6.38 x 1.34 x 9.53 in (576 g)
+ISBN-13: 978-0857506399 (978-0-85750-639-9)
+ISBN-10: 0857506390
 
-### Edition 2: UK Paperback
-- **Format:** Paperback
-- **Publisher:** Penguin / Transworld Publishers Ltd
-- **Release Date:** 2025-11-06
-- **Page Count:** 432 pages
-- **ISBN-13:** 978-1804995075
+Edition 2 — UK Paperback
+Format: Paperback
+Publisher: Penguin / Transworld Publishers Ltd
+Release Date: November 6, 2025 (2025-11-06)
+Page Count: 432 pages
+ISBN-13: 978-1804995075
 
-### Edition 3: US Paperback (Primary US Print Edition)
-- **Format:** Paperback
-- **Publisher:** Poisoned Pen Press (Sourcebooks)
-- **Location:** Naperville, Illinois, USA
-- **Release Date:** 2026-10-06
-- **Page Count:** 416 pages
-- **Dimensions:** 8.2 x 5.5 x 1.2 in
-- **ISBN-13:** 978-1464257902 (978-1-46425-790-2)
-- **ISBN-10:** 1464257906
+Edition 3 — US Paperback (Primary US Print Edition)
+Format: Paperback
+Publisher: Poisoned Pen Press (Sourcebooks)
+Location: Naperville, Illinois, USA
+Release Date: October 6, 2026 (2026-10-06)
+Page Count: 416 pages
+Dimensions: 8.2 x 5.5 x 1.2 in
+ISBN-13: 978-1464257902 (978-1-46425-790-2)
+ISBN-10: 1464257906
 
-### Edition 4: UK eBook
-- **Format:** Digital / eBook
-- **Publisher:** Transworld Digital
-- **Release Date:** 2024-11-07
-- **Page Count:** 368 pages
-- **ISBN-13:** 978-1529936353
+Edition 4 — UK eBook
+Format: Digital / eBook
+Publisher: Transworld Digital
+Release Date: November 7, 2024 (2024-11-07)
+Page Count: 368 pages
+ISBN-13: 978-1529936353
 
-### Edition 5: Unabridged Audiobook
-- **Format:** Audiobook
-- **Narrator:** Tom Turner
-- **Publisher:** Penguin Audio / Transworld
-- **Release Date:** 2024-11-07
+Edition 5 — Unabridged Audiobook
+Format: Audiobook
+Narrator: Tom Turner
+Publisher: Penguin Audio / Transworld
+Release Date: November 7, 2024 (2024-11-07)
 </editions>
 
 <preformatted_citations>
-### Original 2024 UK First Edition (Hardcover)
-- **Chicago:** Meyrick, Denzil. *The Christmas Stocking Murders*. Frank Grasby Mystery, bk. 2. 1st ed. London: Bantam / Transworld Publishers, November 7, 2024. 368 pp. Hardcover. ISBN 978-0-85750-639-9.
-- **MLA:** Meyrick, Denzil. *The Christmas Stocking Murders*. 1st ed., Frank Grasby Mystery, Book 2, Bantam / Transworld Publishers, 7 Nov. 2024. 368 pp., ISBN 978-0857506399.
-- **APA:** Meyrick, D. (2024, November 7). *The Christmas stocking murders* (1st ed., Vol. 2, Frank Grasby Mystery). Bantam / Transworld Publishers.
+Original 2024 UK First Edition (Hardcover)
+Chicago: Meyrick, Denzil. The Christmas Stocking Murders. Frank Grasby Mystery, bk. 2. 1st ed. London: Bantam / Transworld Publishers, November 7, 2024. 368 pp. Hardcover. ISBN 978-0-85750-639-9.
+MLA: Meyrick, Denzil. The Christmas Stocking Murders. 1st ed., Frank Grasby Mystery, Book 2, Bantam / Transworld Publishers, 7 Nov. 2024. 368 pp., ISBN 978-0857506399.
+APA: Meyrick, D. (2024, November 7). The Christmas stocking murders (1st ed., Vol. 2, Frank Grasby Mystery). Bantam / Transworld Publishers.
 
-### 2026 US Paperback Edition (Poisoned Pen Press)
-- **Chicago:** Meyrick, Denzil. *The Christmas Stocking Murders*. Frank Grasby Mystery, bk. 2. Naperville, IL: Poisoned Pen Press, October 6, 2026. 416 pp. Paperback. ISBN 978-1-46425-790-2.
-- **MLA:** Meyrick, Denzil. *The Christmas Stocking Murders*. Frank Grasby Mystery, Book 2, Poisoned Pen Press, 6 Oct. 2026. 416 pp., ISBN 978-1464257902.
+2026 US Paperback Edition (Poisoned Pen Press)
+Chicago: Meyrick, Denzil. The Christmas Stocking Murders. Frank Grasby Mystery, bk. 2. Naperville, IL: Poisoned Pen Press, October 6, 2026. 416 pp. Paperback. ISBN 978-1-46425-790-2.
+MLA: Meyrick, Denzil. The Christmas Stocking Murders. Frank Grasby Mystery, Book 2, Poisoned Pen Press, 6 Oct. 2026. 416 pp., ISBN 978-1464257902.
 </preformatted_citations>
 </book_club_context>
