@@ -125,10 +125,16 @@
       transition: background-color 0.15s ease, border-color 0.15s ease;
     }
 
-    .sample-btn:hover {
+    .sample-btn:hover:not(:disabled) {
       background: #eff6ff;
       border-color: #93c5fd;
       color: #1d4ed8;
+    }
+
+    .sample-btn:disabled,
+    #chat-submit:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
     }
 
     /* Top-Left Corner Book Cover Logo */
@@ -187,7 +193,7 @@
 
         <form id="chat-form" style="display: flex; border-top: 1px solid #e2e8f0; padding: 8px; background: #ffffff;">
           <input id="chat-input" type="text" placeholder="Type a question..." required style="flex: 1; border: 1px solid #cbd5e1; border-radius: 6px; padding: 8px 10px; font-size: 14px; outline: none;" />
-          <button type="submit" style="margin-left: 6px; background: #2563eb; color: #ffffff; border: none; border-radius: 6px; padding: 8px 14px; font-weight: 600; cursor: pointer;">Send</button>
+          <button id="chat-submit" type="submit" style="margin-left: 6px; background: #2563eb; color: #ffffff; border: none; border-radius: 6px; padding: 8px 14px; font-weight: 600; cursor: pointer;">Send</button>
         </form>
       </div>
     </div>
@@ -196,6 +202,7 @@
   <script>
     const PROXY_URL = "https://sarahdrive-chat.raveonette85.workers.dev";
     let knowledgeBase = "";
+    let isBusy = false;
     const statusBadge = document.getElementById("kb-status");
 
     fetch("./knowledge.txt")
@@ -236,6 +243,13 @@
         .trim();
     }
 
+    function setControlsDisabled(disabled) {
+      document.getElementById("chat-submit").disabled = disabled;
+      document.querySelectorAll(".sample-btn").forEach((b) => {
+        b.disabled = disabled;
+      });
+    }
+
     function addMessage(text, isUser) {
       const msgDiv = document.createElement("div");
       msgDiv.textContent = isUser ? text : stripFormatting(text);
@@ -266,8 +280,10 @@
 
     async function askQuestion(question) {
       const cleaned = question.trim();
-      if (!cleaned) return;
+      if (!cleaned || isBusy) return;
 
+      isBusy = true;
+      setControlsDisabled(true);
       addMessage(cleaned, true);
       chatInput.value = "";
       const loadingMsg = addMessage("Thinking...", false);
@@ -282,13 +298,20 @@
         });
 
         const data = await response.json();
-        if (!response.ok || data.error) {
+        if (response.status === 429) {
+          loadingMsg.textContent = "Too many questions at once—please wait 10–15 seconds and try again.";
+        } else if (!response.ok || data.error) {
           loadingMsg.textContent = `Error: ${data.error || "Request failed."}`;
         } else {
           loadingMsg.textContent = stripFormatting(data.reply || "No response returned.");
         }
       } catch (err) {
         loadingMsg.textContent = "Network error reaching the chat service.";
+      } finally {
+        setTimeout(() => {
+          isBusy = false;
+          setControlsDisabled(false);
+        }, 2500);
       }
     }
 
