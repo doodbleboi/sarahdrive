@@ -1,289 +1,72 @@
-```
-# This Time Tomorrow by Emma Straub (2022): Comprehensive Knowledge Reference File
+<book_club_context>
+# CONTEXT: DR. JECKYLL'S BOOK-A-HOLICS BOOK CLUB
 
-**Document Metadata:**
-- **Title:** *This Time Tomorrow*
-- **Author:** Emma Straub
-- **Publication Date:** May 17, 2022 (Riverhead Books / Penguin Random House)
-- **Audiobook Narrator:** Marin Ireland (Penguin Audio)
-- **Dedication:** "For Putney Tyson Ridge"
-- **Epigraphs:**
-  1. *"Only when a story was finished, all fates resolved and the whole matter sealed off at both ends so it resembled, at least in this one respect, every other finished story in the world, could she feel immune, and ready to punch holes in the margins, bind the chapters with pieces of string, paint or draw the cover, and take the finished work to show to her mother, or her father, when he was home."* — Ian McEwan, *Atonement*
-  2. *"This time tomorrow / Where will we be?"* — The Kinks, "This Time Tomorrow" (from *Lola Versus Powerman and the Moneygoround, Part One*, 1970)
-  3. *"Until the future!"* — Leonard Stern, *Time Brothers* (1988)
+<meeting_details>
+- **Book Club Name:** Dr. Jeckyll's "Book-a-holics" Book Club
+- **Venue:** Dr. Jeckyll's Beer Lab (Pantego, Texas)
+- **Date:** Sunday, December 27, 2026
+- **Time:** 6:00 PM CST
+</meeting_details>
 
----
+<book_metadata>
+- **Title:** *The Christmas Stocking Murders*
+- **Cover Tagline:** "'Tis the season to solve a mystery..."
+- **Author:** Denzil Meyrick
+- **Series:** Frank Grasby Mystery (Book 2 / Volume 2)
+- **Genre:** Historical Crime Fiction / Cozy Mystery
+- **Language:** English
+</book_metadata>
 
-## 1. Executive Overview &amp; Core Premise
+<editions>
+### Edition 1: Original UK Hardcover (First Edition)
+- **Format:** Hardcover
+- **Publisher:** Bantam (Imprint of Transworld Publishers / Penguin Random House UK)
+- **Location:** London, United Kingdom
+- **Release Date:** 2024-11-07
+- **Page Count:** 368 pages
+- **Dimensions & Weight:** 6.38 x 1.34 x 9.53 in (576 g)
+- **ISBN-13:** 978-0857506399 (978-0-85750-639-9)
+- **ISBN-10:** 0857506390
 
-### 1.1 The Narrative Setup
-*This Time Tomorrow* is an existential, domestic time-travel novel exploring grief, filial devotion, nostalgia, and the illusion of the life "do-over." 
+### Edition 2: UK Paperback
+- **Format:** Paperback
+- **Publisher:** Penguin / Transworld Publishers Ltd
+- **Release Date:** 2025-11-06
+- **Page Count:** 432 pages
+- **ISBN-13:** 978-1804995075
 
-The story opens in Manhattan in October 2022. The protagonist, **Alice Stern**, is on the precipice of turning forty years old. She lives a solitary, relatively unmoored existence in an above-ground duplex apartment on Cheever Place in Cobble Hill, Brooklyn. For the past decade, she has worked as an admissions officer at her alma mater, **The Belvedere School**—a prestigious, high-society independent preparatory day school on the Upper West Side of Manhattan.
+### Edition 3: US Paperback (Primary US Print Edition)
+- **Format:** Paperback
+- **Publisher:** Poisoned Pen Press (Sourcebooks)
+- **Location:** Naperville, Illinois, USA
+- **Release Date:** 2026-10-06
+- **Page Count:** 416 pages
+- **Dimensions:** 8.2 x 5.5 x 1.2 in
+- **ISBN-13:** 978-1464257902 (978-1-46425-790-2)
+- **ISBN-10:** 1464257906
 
-Alice's private life is dominated by an impending, devastating loss: her seventy-three-year-old father, cult science-fiction author **Leonard Stern**, is dying in the Intensive Care Unit (ICU) on the seventh floor of Columbia University Irving Medical Center / New York-Presbyterian Hospital at 168th Street in Washington Heights. Leonard is suffering from catastrophic multisystem organ failure (heart, kidneys, and liver). There is no single tumor to excise or infection to eradicate; his body is failing systematically.
+### Edition 4: UK eBook
+- **Format:** Digital / eBook
+- **Publisher:** Transworld Digital
+- **Release Date:** 2024-11-07
+- **Page Count:** 368 pages
+- **ISBN-13:** 978-1529936353
 
-On the eve of her fortieth birthday, Alice's thirty-five-year-old boyfriend, **Matt**, takes her to an austere, trendy Midtown restaurant where the waitstaff wear silk pajamas and dishes are listed strictly by raw ingredients. Sensing an impending marriage proposal, Alice pre-empts him and gently declines, unwilling to surrender her autonomy or enter a conventional domestic partnership that feels emotionally ungrounded. 
+### Edition 5: Unabridged Audiobook
+- **Format:** Audiobook
+- **Narrator:** Tom Turner
+- **Publisher:** Penguin Audio / Transworld
+- **Release Date:** 2024-11-07
+</editions>
 
-The following night (Saturday, October 15, 2022), her best friend from high school, **Samantha "Sam" Rothman-Wood**—a successful corporate litigation attorney, mother of two, and heavily pregnant with her third child—takes Alice out for a birthday dinner at an expensive restaurant inside the Hudson Yards mall complex. Afterward, reluctant to return to her silent Brooklyn apartment, Alice embarks on a nostalgic, solitary drinking journey through Midtown, culminating in a subterranean Russian-themed bar named **Matryoshka**, located inside the 50th Street subway station along the 1 train line.
+<preformatted_citations>
+### Original 2024 UK First Edition (Hardcover)
+- **Chicago:** Meyrick, Denzil. *The Christmas Stocking Murders*. Frank Grasby Mystery, bk. 2. 1st ed. London: Bantam / Transworld Publishers, November 7, 2024. 368 pp. Hardcover. ISBN 978-0-85750-639-9.
+- **MLA:** Meyrick, Denzil. *The Christmas Stocking Murders*. 1st ed., Frank Grasby Mystery, Book 2, Bantam / Transworld Publishers, 7 Nov. 2024. 368 pp., ISBN 978-0857506399.
+- **APA:** Meyrick, D. (2024, November 7). *The Christmas stocking murders* (1st ed., Vol. 2, Frank Grasby Mystery). Bantam / Transworld Publishers.
 
-Intoxicated on complimentary birthday tequila shots poured by a veteran bartender who claims to remember when the bar was frequented by teenagers with fake IDs in the 1990s, Alice hails a luxury black SUV ride uptown to her childhood home: **Pomander Walk**, a historic, gated micro-neighborhood on the Upper West Side cutting between 94th and 95th Streets. Unable to find her house key, nauseous, and freezing in the autumn rain, Alice stumbles into the small, freestanding wooden potting shed (guardhouse) at the entrance of the Walk, collapses onto the dirt floor, and falls asleep.
-
-### 1.2 The Inciting Anomaly
-When Alice opens her eyes at 7:00 a.m., she does not wake up forty years old on Pomander Walk in 2022. Instead, she awakens in her sixteen-year-old body, in her childhood bedroom, on the exact morning of her sixteenth birthday: **Saturday, October 19, 1996**.
-
-Outside her bedroom door, her father, Leonard Stern, is not dying in a sterile hospital ward. He is forty-nine years old, bursting with physical health, possessed of thick, wavy, dark-brown hair and a full beard, pacing the kitchen in his signature denim trucker jacket, drinking a red can of classic Coca-Cola, and working on his legal pad at the round wooden kitchen table with their sleek, jet-black cat, **Ursula**.
-
-What follows is not a conventional sci-fi adventure to "fix history," prevent world catastrophes, or solve murders. Instead, Alice enters a recurring temporal loop where she repeatedly revisits October 19, 1996, attempting to alter her past choices, rescue her father from his future mortality, test alternative marital and financial destinies, and ultimately confront the inevitability of loss.
-
----
-
-## 2. Setting Cartography &amp; Micro-Geographies
-
-The geography of New York City in *This Time Tomorrow* functions as an emotional, historical, and sociological palimpsest. The urban landscape reflects the changes in Alice's interior life:
-
-### 2.1 Pomander Walk (Upper West Side)
-- **Physical Layout &amp; Origins:** A private, gated pedestrian enclave running north-south through the center of the block between West 94th and West 95th Streets, situated between Broadway and West End Avenue.
-- **Architectural Lore:** Built in 1921 by a hotel developer who drew inspiration from a theatrical set of an English village in Louis N. Parker's play *Pomander Walk*. The Walk consists of twenty-seven miniature two-story Tudor-style cottages with timbered facades, stucco, red-tiled roofs, window flower boxes, and miniature front gardens. Alice describes it as a *"facsimile of a facsimile, a real version of a fictional place, with two rows of tiny houses that looked straight out of 'Hansel and Gretel,' locked behind a gate."*
-- **The Potting Shed / Guardhouse:** A tiny, detached wooden structure situated near the interior entrance gate. It normally stores lawnmowers, rakes, fertilizer, and terra-cotta pots. This shed serves as the physical vessel and aperture for the temporal portal.
-
-### 2.2 The Belvedere School (Upper West Side)
-- **Location &amp; Demographics:** A hyper-elite, prestigious co-educational independent college preparatory school located on the Upper West Side (near 85th Street and Central Park West).
-- **Institutional Culture:** Caters to old-money Manhattan dynasties, celebrity progeny, Wall Street executives, and artists. Its mascot is the "Belvedere Knights." The admissions office is staffed by Director **Melinda**, Alice Stern (Class of 1998), and junior officer **Emily**.
-
-### 2.3 Matryoshka (The Subway Bar)
-- **Location:** Inside the mezzanine level of the 50th Street subway station (historically serving the 1/9 lines, now the 1 line).
-- **Atmosphere:** An underground landmark marked only by a heavy black door with a crimson letter "M" painted at eye level. Features cracked black leather sofas, vintage pinball machines, a closet-sized jukebox, and an old photobooth where patrons frequently hooked up. Named after Russian nesting dolls (*Matryoshka*), symbolizing the layered, nested nature of human age and consciousness.
-
-### 2.4 The Medical Perimeter: Columbia Presbyterian (168th Street)
-- **Transit Pilgrimage:** Located in Washington Heights at 168th Street and Broadway/Fort Washington Avenue. From Brooklyn, Alice travels via the 2/3 express subway to 96th Street, transferring to the 1 local to 168th Street (a one-hour commute); from Belvedere, it is a straight 30-minute shot on the C train from 86th Street.
-- **Atmosphere:** Described in Chapter 1 through casino imagery: *"TIME DID NoT Exist IN the hospital. Like a Las Vegas casino, there were no clocks anywhere, and the harsh fluorescent lighting remained equally bright during the entire stretch of visiting hours."* Across Fort Washington Avenue hangs a massive municipal banner boasting that the hospital is ranked among the best in the nation—an institutional metric Debbie later critiques as prioritizing survival "stats" over hospice dignity.
-
----
-
-## 3. The Rules and Mechanics of Time Travel
-
-Unlike complex theoretical physics or multiverse machines, the rules of time travel in *This Time Tomorrow* are domestic, somatic, and biologically punitive:
-
-1. **The Portal Aperture (The Shed):** The portal exists solely within the guardhouse/potting shed on Pomander Walk. It requires no buttons or dials; a traveler must simply be inside it alone, asleep, in a state of physical surrender.
-2. **The Temporal Operating Window (3:00 a.m. to 4:00 a.m.):** The portal operates exclusively between 3:00 a.m. and 4:00 a.m. Entering the shed at any other hour yields only gardening dirt and lawn tools.
-3. **The Spatial Condition (The Clean Shed):** The shed must be cleared of physical clutter. Leonard reveals in Chapter 56 that he deliberately filled the shed with tools, flower pots, and broken lawn chairs for years to keep himself from using it.
-4. **Single Fixed Destination ("One Route per Person"):** Travelers cannot steer or choose arbitrary coordinates in time. Each person has a singular temporal anchor determined by the moment of absolute, unconditional love in their lifetime:
-   - **Leonard's Destination:** October 12, 1980 (the day Alice was born at Roosevelt Hospital).
-   - **Alice's Destination:** October 19, 1996 (the morning of her sixteenth birthday on Pomander Walk).
-5. **The 24-Hour Cycle Duration:** Jumps to the past last precisely one day. When the clock strikes the 3:00 a.m. threshold the following night, the traveler is drawn back to the present. While the traveler experiences twenty-four full hours in the past, only thirty to sixty seconds elapse in the originating timeline.
-6. **Consciousness Co-Tenancy ("Roommates"):** When the adult mind travels back, it cohabits the physical body with the adolescent self. As the narrative states: *"The sixteen-year-old hadn’t been raptured out in order for the forty-year-old to move in—they were roommates."*
-7. **No Residual Memory for the Younger Self:** When the older consciousness returns to the future, the younger self retains zero awareness of having been inhabited. The past self continues forward living their life organically, leaving the returning adult to experience "temporal fuzziness" (the "festive amnesiac" effect) upon arriving in an altered timeline.
-8. **The Biological Toll ("The Wobbling" and Multi-Organ Failure):** Time travel physically degrades the human body. It causes severe morning headaches, sensory vertigo ("the wobbling"), and systemic cellular aging. Leonard's terminal organ failure at age 73—where his internal organs resemble those of a 96-year-old man—is revealed in Chapter 56 to be the cumulative biological price of his repeated, secret journeys back to 1980 to witness Alice's birth.
-9. **Cosmic Inertia ("Life is Sticky"):** The universe resists major narrative overhauls. As Leonard explains using his car-on-a-track metaphor in Chapter 35: *"The good news is that life is pretty sticky. It’s hard to change things too much... Time likes stability. I think about it like a car on a track. The car wants to stay on, and so it does, most of the time... It’s gotta be something big in order to knock you far off the track."* Death remains an unmovable fixed point; no amount of diet changes, running, or timeline tinkering can prevent Leonard's ultimate passing.
-
----
-
-## 4. Master Character Dossiers
-
-### 4.1 Alice Stern
-- **Full Legal Name:** Alice Stern
-- **Vital Dates:** Born October 12, 1980, at Roosevelt Hospital in Manhattan. Turns 40 in October 2022; relives her 16th birthday on October 19, 1996.
-- **Physical Appearance (Age 40):** Tall stature (reached adult height of roughly 5'9" at age thirteen, matching her father); thin, flat dark-brown hair; dark circles under her eyes; creaky knees that make "crinkling noises like Rice Krispies."
-- **Physical Appearance (Age 16):** Smooth, creamy porcelain skin; comical bright pink cheeks ("like a Renaissance painting"); center-parted shoulder-length brown hair; narrow thighs and a flat stomach; a minor budding blemish on her chin.
-- **Physical Appearance (Alternate Realities):**
-  - *San Remo Penthouse Timeline (Part Three):* Highlighted blond hair, darker and enlarged nipples, a soft post-childbirth belly marked by silvery stretch marks ("Morse code that read I've had two babies").
-  - *Bohemian Loop (Ch. 49):* Completely shaved head (using Leonard's beard trimmer); shoulder tattoo of the AMNH blue whale.
-  - *New Zealand Loop (Ch. 50):* Bleached white crew cut, deeply tanned skin, muscular arms, carrying a professional camera.
-- **Signature Outfits:**
-  - Oversized yellow 1980s *Crazy Eddie* promotional graphic T-shirt over men's plaid boxer shorts.
-  - Vintage heavy wool black/navy sailor pants from *Alice Underground* with double-breasted anchor buttons down the flap and a lace-up rear tie, paired with a white vintage silk lingerie camisole.
-  - 16th birthday party: Champagne silk slip dress, rhinestone tiara, Calvin Klein underwear, and dark lipstick (*Toast of New York* / *Rum Raisin*).
-  - 40th birthday alternate gala: The "flamingo dress"—a candy-pink sheath with a high ruffled collar and a skirt of trembling pink ostrich feathers.
-  - Home hospice vigil: Faded navy *Belvedere Knights* school gym sweatpants.
-- **Partners:** Unmarried in baseline 2022 (rejects Matt's proposal). Married to Tommy Joffey in the alternate Part Three timeline (mother to Leo and Dorothy). Reconnects with Kenji Morris in the novel's final chapter.
-
-### 4.2 Leonard Stern
-- **Full Legal Name:** Leonard Stern
-- **Vital Dates:** Born circa 1949; dies in late October 2022 at age seventy-three.
-- **Literary Profile:** Author of cult speculative fiction. Achieved massive fame with *Time Brothers* (published 1988), which became a syndicated television show airing between 1989 and 1995. In altered timelines, he writes *Dawn of Time* (published 1998; won Best Novel 1998 spaceship trophy).
-- **Physical Appearance (Age 73):** Frail, emaciated frame; sunken cheeks with gray stubble; deeply hollowed eye sockets; thin, wispy gray hair; skin covered in purple bruises from blood-thinning injections; shallow, rasping respiration; dressed in hospital gowns and soft flannel plaid bathrobes.
-- **Physical Appearance (Age 49):** Vibrant, bouncy, wavy rich-brown hair without gray; full, well-groomed brown beard; laugh crinkles around smiling eyes; bounding, energetic theatrical stride ("like Cary Grant with an umbrella").
-- **Wardrobe &amp; Habits:** Blue denim trucker jacket worn almost daily; heather-gray cotton T-shirts; corduroy trousers; scuffed gray New Balance sneakers; open red cans of classic Coca-Cola; packs of cigarettes; pilot G2 pens and yellow legal pads.
-- **Spouses:**
-  1. *Serena* (married circa 1978, divorced circa 1988 when Alice was six).
-  2. *Deborah "Debbie" Fink (screen name: Deborah Fox)*, actress who played Dawn's mother in the film/TV adaptation of *Dawn of Time*; married Leonard in his fifties.
-
-### 4.3 Samantha "Sam" Rothman-Wood
-- **Full Legal Name:** Samantha Rothman-Wood (née Samantha Rothman).
-- **Demographics &amp; Career:** Black woman; Alice's lifelong best friend from Belvedere. Partner at a prestigious corporate litigation law firm in Manhattan.
-- **Domestic Life:** Married for fifteen years to **Josh Wood**; resides in a sprawling colonial house in Montclair, New Jersey. Mother to Evie (7), Leroy (infant), and a third unborn child.
-- **Physical Appearance (Age 16):** Petite, athletic frame; close-cropped natural textured hair; bleached cowrie-shell choker necklace; oversized striped Ralph Lauren polo shirts; baggy wide-leg carpenter jeans with frayed hems; Doc Martens boots. Smells of *Love's Baby Soft*, cocoa butter, and *Herbal Essences* shampoo.
-- **Physical Appearance (Age 40):** Polished, elegant corporate professional; closet full of high heels; heavily pregnant in third trimester with a protruding belly described as a "watermelon balanced on her pelvis"; swollen feet compared to walking on meatballs.
-
-### 4.4 Thomas "Tommy" Joffey
-- **Full Legal Name:** Thomas Joffey (often referred to in adolescence as "Tommy Gardner" or "Tommy Joffey").
-- **Background:** Grew up in the legendary San Remo twin-tower co-op on Central Park West. Alice's unrequited high school crush.
-- **Physical Appearance (Age 16):** Tall, willowy frame ("like there was always a breeze blowing against him"); smooth olive skin; dark brown hair tucked behind ears; symmetrical jaw; sleepy brown eyes; ringer T-shirts; plain brown cord neckband; habit of slumping deeply in school desks; signature single-chin nod. Smokes Parliament cigarettes.
-- **Physical Appearance (Age 40):** Lean, athletic, and handsome; dark curly hair laced with silver at the temples; wears tailored charcoal suits and luxury designer exercise gear.
-- **Spouses:**
-  - *Baseline Timeline:* Married to **Hannah Joffey** (an artist from Los Angeles with an asymmetrical nose and waist-length dark brown hair); father to five-year-old **Raphael ("Rafe") Joffey**.
-  - *Alternate Timeline:* Married to **Alice Stern**; father to **Leo Joffey** and **Dorothy Joffey**.
-
-### 4.5 Supporting Cast
-- **Deborah "Debbie" Fink (Fox):** Leonard's second wife. An actress who appeared on the 1980s children's television show *Before and After School*. Described as "nicely dense, like a snowman," with a corona of gray curls and a comforting, generous bosom ("the word bosom personified"). Devotedly nurses Leonard during home hospice.
-- **Serena:** Alice's mother. Stood nearly six feet tall; blond, effortless, and flighty in youth. Left New York when Alice was six to join a spiritual commune in the California desert. Communicates via crystal gifts, singing bowls, and emoji-only text messages.
-- **Matt:** Alice's baseline 2022 boyfriend. 35 years old; works in digital media; does CrossFit; has a small beer belly; sweats profusely and bounces his knee nervously under tables.
-- **Kenji Morris:** A Belvedere student one year behind Alice (Class of 1999). Tall, thin, sway-backed; striking waterfall of thick black hair sweeping across one eye. Lost his father to illness at age twelve. Re-enters Alice's life in the final chapter via text message.
-- **Ursula the Cat:** Leonard's pet domestic cat. Jet-black fur, green-yellow eyes, rough sandpaper tongue. Impossibly long-lived; drapes around human shoulders like a fur stole.
-- **London:** Front-desk security/receptionist at Columbia Presbyterian. A middle-aged Black man with a distinctive gap between his front teeth and an extraordinary memory for hospital visitors.
-- **Nurse Mary:** Visiting home hospice nurse from Trinidad. Wears wire-rimmed spectacles and floral scrubs; reads paperbacks with a clip-on light; brings homemade chickpea doubles to the Stern family.
-- **Simon Rush:** Close sci-fi author friend of Leonard. Known for high-end audio equipment, a vast vinyl record collection, stained white button-down shirts, and gray chest hair.
-- **Melinda:** Director of Admissions at Belvedere. Warm, authoritative, maternal; wears a distinctive charm necklace of miniature matchbox cars and airplanes that she later gifts to Alice.
-- **Emily:** Admissions co-worker at Belvedere. 28 years old; highly emotive with cheeks that flush bright magenta; dates kindergarten assistant teacher Ray Young.
-
----
-
-## 5. Granular Food &amp; Beverage Directory
-
-Food functions in *This Time Tomorrow* as a primary sensory anchor and temporal barometer:
-
-1. **Gray's Papaya (Broadway &amp; 72nd Street):**
-   - *Hot Dogs:* Split-top grilled frankfurters on white buns served with mustard, ketchup, relish, and sauerkraut. Leonard orders four hot dogs at a time: two with mustard and ketchup, and two loaded with sauerkraut and onions, calling them his "favorite vegetables."
-   - *Papaya Drink:* Sweet, frothy orange tropical juice churned in clear plastic countertop bubblers.
-2. **V&amp;T Pizzeria (110th Street &amp; Amsterdam Avenue):**
-   - *The Pizza:* Described as having a "molten, liquid center, the vortex of a whirlpool" where the cheese slides off in a sheet, requiring fingers or a knife to reassemble. Toppings include pepperoni, mushrooms, and sausage and peppers.
-   - *Pizzeria Salad:* A wan, watery bowl of iceberg lettuce and pale tomatoes.
-   - *Drinks:* Red cans of Coca-Cola for the teenagers; cheap house red wine served in tumblers that Leonard puckers at, calling it "vinegar, but I love vinegar."
-3. **Emack &amp; Bolio's Ice Cream (Amsterdam Avenue):**
-   - *Alice's Order:* Scoops of mint chocolate chip and double chocolate ice cream loaded with hot fudge sauce and rainbow sprinkles (alternating with butterscotch in later loops).
-   - *Sam's Order:* Scoops of pistachio and strawberry ice cream with whipped cream.
-   - *Leonard's Order:* A large cup of cookie dough ice cream.
-4. **City Diner (Broadway &amp; 90th Street):**
-   - Classic diner fare: grilled cheese sandwiches, double orders of french fries, hamburgers, and milkshakes. Accompanied by Leonard's running joke that he will order the "boiled scrod." Bottomless black coffee.
-5. **Jackson Hole Burgers (85th &amp; Columbus Avenue):**
-   - Glorified diner burgers described as "enormous, like hockey pucks for giants," served alongside colossal, battered onion rings. (Confirmed in 2022 to have permanently closed).
-6. **Leonard's Home Kitchen Staples:**
-   - *Classic Coca-Cola:* Chilled red cans of classic Coke consumed at all hours, including while brushing teeth.
-   - *Post Grape-Nuts Cereal:* Leonard's favorite boxed cereal, eaten in white bowls with cold milk. Alice calls them "crumbs left over when making good cereal."
-   - *Pan-Fried Eggs:* Crispy fried eggs left alone in the skillet long enough to develop brown, crunchy edges.
-   - *The Midnight Drink:* A sweating glass of ice water beside a sweating glass of bourbon/liquor on a legal pad.
-   - *The 1996 Breakfast Plate:* Lightly browned white toast, two peeled hard-boiled eggs, a single Nabisco Oreo cookie, coffee, and a can of Coke.
-   - *Popcorn:* Microwave popcorn popped in the bag before watching VHS movies on the couch.
-7. **Hospital &amp; Hospice Sustenance:**
-   - *Apples Three Ways:* Institutional hospital lunches consisting of an apple, applesauce, and apple juice.
-   - *Kiosk Snacks:* A bag of potato chips, a Snickers candy bar, and weak cafeteria coffee brought by Debbie.
-   - *Trinidadian Doubles:* Fried flatbreads filled with curried chickpeas brought by nurse Mary.
-   - *Vigil Bowls:* Fresh clementines, seedless grapes, and salted pretzels set out during Leonard's final day.
-8. **Party, Fine Dining &amp; Alternate Timeline Fare:**
-   - *Matt's Proposal Dinner:* An ingredient-only menu featuring pea shoots, kabocha squash, handmade ricotta, sage, brown butter, oyster mushrooms, and sausage; dry white wine; a mysterious green dessert that "tasted like creamed grass" (flan/pudding); a drop of soy sauce beneath the ring box.
-   - *San Remo 40th Birthday Gala:* Tall flutes of champagne; warm bite-sized quiches on silver trays; mini lobster rolls eaten in one bite; a paper napkin piled with greasy cocktail shrimp smuggled by Sam.
-   - *Subway Bar (Matryoshka):* Free birthday shots of golden tequila tasting like a "smoky kiss"; pints of spilled beer.
-   - *16th Birthday Party:* Refrigerator packed with cold beers; bowls of salty potato chips; Helen's vodka-scented breath.
-   - *Times Square Hotel Room:* Green frozen margaritas blended in a portable machine; tumblers of bourbon.
-   - *Childhood Wedding:* Unlimited Shirley Temples garnished with maraschino cherries.
-   - *H&amp;H Bagels:* Daydreamed warm, fresh Upper West Side bagels steaming out of the oven.
-   - *Chapter 51 Birthday Marathon:* Dim sum and dumplings at Jing Fong (Chinatown); high tea at the Plaza Hotel; giant ice cream sundaes at Serendipity 3; deep-dish pizza at Uno; lox at Barney Greengrass; assorted European cookies at Hungarian Pastry Shop; cheese enchiladas and margaritas at Lucy's; penne alla vodka at Isola.
-
----
-
-## 6. Real-World Connections &amp; Biographical Origins
-
-### 6.1 Peter Straub (1943–2022)
-*This Time Tomorrow* is an autobiographical tribute to Emma Straub's real-life father, the renowned American novelist **Peter Straub**. 
-- **Literary Renown:** Peter Straub was a master of literary horror, dark fantasy, and psychological suspense, authoring classics such as *Ghost Story*, *Shadowland*, *Koko*, and *The Talisman* (co-written with Stephen King).
-- **The Father-Daughter Dynamic:** Emma grew up in an Upper West Side brownstone on West 85th Street lined with thousands of books. Her real-world relationship with Peter mirrored Alice and Leonard's: watching *Jeopardy!*, drinking Coca-Cola, walking for hot dogs and burgers, and listening to jazz.
-- **The Spark of the Novel:** In the summer of 2020, Peter Straub was hospitalized at Columbia Presbyterian Hospital with severe cardiovascular complications. Emma visited him weekly during the peak of COVID-19 isolation. Struggling to write her existing project, she told her father, who suggested: *"Maybe you should write a book about a woman visiting her father in the hospital."*
-- **"What Page Do I Die On?":** When Emma finished the manuscript, Peter read it immediately, jokingly flipping to the back and asking what page he died on. He loved the book and reread it multiple times before his death on September 4, 2022, at age 79.
-- **Final Moments:** On the day Peter died in the ICU at Columbia Presbyterian, Emma played jazz records (Miles Davis, Paul Desmond) and read him two poems: Frank O'Hara's *"Having a Coke with You"* and Richard Wilbur's *"The Writer"*.
-- **Author's Note Synthesis:** In her Author's Note, Straub explicitly states: *"Leonard Stern is a science-fiction writer... Peter Straub wrote more than twenty books, all of them scary. Alice is single and childfree, I am married with children. The characters are not me and my father, except when they are. None of the facts are real, but the feelings all are."*
-
-### 6.2 Emma Straub &amp; Books Are Magic
-- **Independent Bookselling:** Emma Straub is the co-owner of **Books Are Magic**, a beloved independent bookstore in Cobble Hill/Brooklyn Heights, Brooklyn.
-- **Audiobook Dimension:** The audiobook edition was narrated by actress **Marin Ireland**, whose performance received critical acclaim across Goodreads and literary publications for capturing the dual cynicism and vulnerability of Alice's voice.
-
----
-
-## 7. Pop Culture, Literary &amp; Historical Trivia Index
-
-The novel is deeply grounded in the cultural iconography of the 1980s, 1990s, and 2020s:
-
-- **1990s Music:** The Cranberries (*"Linger"*), The Knack (*"My Sharona"*), Liz Phair, Green Day, Oasis, Mary J. Blige and Method Man (*"You're All I Need to Get By"*), Sheryl Crow, A Tribe Called Quest, The Notorious B.I.G., The Fugees, and The Kinks (*"This Time Tomorrow"*).
-- **1990s Teen &amp; Film Culture:** *Reality Bites* (Winona Ryder and Ethan Hawke bedroom poster), *My So-Called Life* (Jordan Catalano / Jared Leto), *Pretty in Pink* (Molly Ringwald's reconstructed prom dress), *Back to the Future* / *Back to the Future Part II* (Marty McFly), *Peggy Sue Got Married* (Kathleen Turner), *13 Going on 30* (Jenna Rink's wedding dress), *Beverly Hills, 90210* (Donna Martin catching her mother cheating with Color Me Badd).
-- **Television &amp; Media:** *Jeopardy!* (hosted by Alex Trebek, whose 2020 death from cancer is noted as a loss of cultural stability), *Law &amp; Order* (ambient television audio heard through the drywall of the Amsterdam Avenue psychic shop), *Before and After School* (the fictional 1980s show starring Debbie Fox).
-- **Literature &amp; Sci-Fi:** *The Chronicles of Narnia* (C.S. Lewis's wardrobe, gas lamp, and Mr. Tumnus referenced in *Dawn of Time*), Eric Carle's children's book on seahorse fathers, Frank O'Hara's poetry, Richard Wilbur's poetry, and William Shakespeare's *Henry V* (*"Once more unto the breach"* paraphrased by Leonard).
-- **Brands &amp; Products:** *Crazy Eddie* electronics stores ("His prices are insaaaaane!"), *Sassy* magazine, *Seventeen* magazine, *Rolling Stone*, *The New York Times*, *The New Yorker*, *New York Magazine*, *People* magazine (October 1996 JFK Jr. and Carolyn Bessette wedding cover), *Calvin Klein CK One* perfume, *Love's Baby Soft*, *Calyx* perfume, *Revlon* lipsticks (*Rum Raisin*, *Toast of New York*, *Cherries in the Snow*), *Caboodles* makeup tackle boxes, *Newport* menthol cigarettes, *Parliament* cigarettes, *L.L.Bean* flannels, *North Face* fleeces, *Doc Martens* boots, *Ralph Lauren* polo shirts, *Snapple* fruit beverages (and the clicking metal cap trick), *Venmo* QR codes, and *Apple Find My iPhone* alerts.
-- **Historical Milestones:** JFK Jr.'s Frisbee games in Central Park; the deaths of JFK Jr. and Carolyn Bessette; the transition from subway tokens to the MetroCard to contactless OMNY; the demotion of Pluto as a planet; the 2020 COVID-19 pandemic.
-
----
-
-## 8. Goodreads Reader Reception, Critical Trends &amp; Popular Takes
-
-Analysis of thousands of reader reviews across Goodreads yields consistent interpretive patterns:
-
-1. **"A Love Story, But Not a Romance":** The most prevalent reader observation. While marketed with time-travel and romantic tropes, the overwhelming consensus is that the book's true emotional core is the singular, unconditional love between a parent and child.
-2. **The "Universal Wish for One More Day":** Readers who have experienced parental loss or caretaking fatigue resonate deeply with the fantasy of spending a boring, ordinary afternoon eating hot dogs and reading the paper with a young, healthy parent.
-3. **The "Anti-Fix" Resolution:** Readers overwhelmingly praise the ending because Alice does not magically prevent Leonard's death or engineer a fairy-tale domestic life. She realizes that life cannot be curated, and that accepting ordinary, unrepeatable linear days is the ultimate act of adulthood.
-4. **The Immortality of Ursula the Cat:** A viral, humorous talking point across hundreds of Goodreads reviews. Readers frequently calculate that because Alice is 16 in 1996 and 40 in 2022, Ursula would have to be 26 to 30 years old, jokingly crowning Ursula an "immortal, time-traveling feline."
-5. **Media Comparisons:** Readers consistently compare the novel to:
-   - *The Midnight Library* by Matt Haig (frequently describing Straub's novel as warmer, less clinical, and more emotionally grounded).
-   - *About Time* (the 2013 Richard Curtis film, for its focus on a father-child time-travel connection).
-   - *13 Going on 30* (routinely inverted as *"13 Going on 30 in reverse"*).
-   - *Groundhog Day* and *Sliding Doors*.
-
----
-
-## 9. Comprehensive Database of Verbatim Thematic Quotes
-
-These quotes encapsulate the novel's core philosophical arguments:
-
-1. **On the Timeless Disorientation of Hospitals:**
-   &gt; *"TIME DID NoT Exist IN the hospital. Like a Las Vegas casino, there were no clocks anywhere, and the harsh fluorescent lighting remained equally bright during the entire stretch of visiting hours."* (Narrator, Chapter 1, p. 11)
-2. **On the Fragility of Human Physiology:**
-   &gt; *"Alice understood now, as she never truly had before, how the body was a Rube Goldberg machine, and every time one domino or lever got knocked sideways, the whole thing would stop. When the doctors poked their heads into the ICU, it was just the word failure, over and over again."* (Narrator, Chapter 1, p. 12)
-3. **On the Inevitable Singularity of Death:**
-   &gt; *"It could only end one way, and it would only happen once. No matter how many times a person was on a bumpy airplane, or in a car accident, or stepped out of traffic just in time, no matter how many times they fell and did not break their neck. This was how it went for most people—actual dying, over a period of time. The only surprise left would be when it happened, the actual day, and then all the days that followed, when he did not push away the boulder or stick his hand out of the ground."* (Narrator, Chapter 1, p. 12)
-4. **On New York City as an Engine of Erasure:**
-   &gt; *"...but that was New York, watching every place you'd kissed or cried, every place you loved, turn into something else."* (Narrator, Chapter 42, p. 179)
-5. **On the Illusion of Wealth Protection:**
-   &gt; *"Their lives had been in such a thick bubble that real problems would have to have been professional safecrackers to break in. Rich people had problems, of course—Tommy’s parents were cold and absent, his grandmother was a famous drunk, whatever else was hidden deeper—but Alice had never seen what happened to Tommy in the face of actual anger, if he turned sad or sour, if his anger went inward or outward. That’s what took years to learn, which habits would calcify into immovable traits."* (Narrator, Chapter 42, p. 180)
-6. **On Life as Daily Practice (The Dillard Maxim):**
-   &gt; *"She felt like a walking needlepoint pillow—The way you spend your days is the way you spend your life."* (Narrator, Chapter 44, pp. 189–190)
-7. **On Literature as the Physical Preservation of Loved Ones:**
-   &gt; *"They were all tiny little parts of him, preserved forever, molecules that had rearranged themselves into words on a page, but Alice could see them for what they were, which was her father."* (Narrator, Chapter 43, p. 187)
-8. **On Parent-Child Fiction as Love Story:**
-   &gt; *"The story was complicated—portals, a mystery to solve, different years, different realities. But Alice could read it for what it was, which was a love story. Not a romance—there was no sex in the entire book, a few kisses, that was it—the book was about the love between a single parent and their only child. It wasn’t funny. It was earnest. It was the kind of thing that Leonard would never have said aloud to Alice, not in a million years. But it was true all the same."* (Narrator, Chapter 43, p. 187)
-9. **On Parents and Children as Lifelong Peers:**
-   &gt; *"He had been young, and she had been young—they had been young together. Why was it so hard to see that, how close generations were? That children and their parents were companions through life. Maybe that’s why she was here now. Maybe this was the moment when they were both at their best, and together."* (Narrator, Chapter 61, p. 229)
-10. **On the Permanence and Conservation of Love:**
-    &gt; *“'I don’t know how many people I really, really love, who really, really love me, you know what I mean? I know that sounds pathetic, but it’s true.' 'It is true,' Leonard said. 'But that love doesn’t vanish. It’s still there, inside everything you do. Only this part of me is going somewhere, Al. The rest? You couldn’t get rid of it if you tried. And you never know what’s going to happen next. I was older than you are now when I met Debbie. Time to go forward into the breach. Until the future, at last.'”* (Alice &amp; Leonard, Chapter 62, p. 233)
-11. **On Ordinary Dying as Good Fortune:**
-    &gt; *“'No. This is the deal. We all have a time, and this is mine. Whether it’s today or tomorrow or next month, this is it.' 'I just don’t fucking like that, Dad.' Alice was surprised to find herself crying. 'I don’t like it much, either,' Leonard said. He shut his eyes. 'But there’s no other way. This is how it ends, for all of us. If we're lucky.'”* (Leonard &amp; Alice, Chapter 62, p. 233)
-12. **On Art and Fiction as Secular Religion:**
-    &gt; *"He wasn’t religious, and so neither was she. Fiction, maybe, or art—were those religions? Believing that the stories you told could save you, and could reach everyone you had ever loved?"* (Narrator, Chapter 63, p. 236)
-13. **On Choosing Presence over Escape:**
-    &gt; *"She swung her legs onto the floor and sat up. She could see the clock above the kitchen table—it was 3:05 a.m. She could leave now, right now—she could walk out the front door and be sixteen again... Alice pushed herself up to stand and walked into Leonard’s bedroom, her own headlights lighting the way."* (Narrator, Chapter 63, pp. 235–236)
-
----
-
-## 10. Gemini API System Prompt &amp; Agent Implementation Guidelines
-
-When deploying a Gemini model or retrieval agent as a literary specialist on *This Time Tomorrow*, configure the system instructions with the following rules:
-
-### 10.1 Grounding Guardrails
-1. **Zero Hallucination on Mechanics:** Enforce that time travel requires no machines, crystals, or complex spells. The aperture is strictly the garden shed on Pomander Walk between 3:00 and 4:00 a.m.
-2. **Fixed Personal Targets:** Reject any claim that Alice or Leonard can visit any date at will. Alice can only reach October 19, 1996; Leonard can only reach October 12, 1980.
-3. **Memory Integrity:** Maintain that teenage Alice never remembers adult Alice inhabiting her body. Do not depict young Alice having prophetic knowledge of 2022.
-4. **Physical Reality of Illness:** Ground Leonard's death in multi-organ failure caused by his own time travel to 1980, not smoking, cancer, or dietary neglect.
-5. **No Romantic Fairy-Tale Ending:** Avoid depicting Alice ending up married to Tommy Gardner or Matt. The canonical resolution leaves her single, living in Cobble Hill, working at Belvedere, and in casual touch with Kenji Morris.
-
-### 10.2 Recommended Prompt Architecture
-```yaml
-system_instruction: |
-  You are an expert literary scholar and close-reader specializing in Emma Straub's 'This Time Tomorrow' (2022).
-  Your responses must be strictly grounded in the novel's text, official interviews, and author notes.
-  
-  Key Directives:
-  - Time Travel: Domestic, biological, and emotionally anchored. Shed on Pomander Walk, 3:00-4:00 AM.
-  - The Destinations: Alice -&gt; Oct 19, 1996; Leonard -&gt; Oct 12, 1980.
-  - Core Theme: A love story between a single father and daughter; death is an unmovable fixed point.
-  - Tone: Wry, tender, observant, steeped in New York City geography and 1990s sensory nostalgia.
-  - Never fabricate character surnames, outside scientific mechanisms, or alternate plotlines not in the book.
-```
-
-```
+### 2026 US Paperback Edition (Poisoned Pen Press)
+- **Chicago:** Meyrick, Denzil. *The Christmas Stocking Murders*. Frank Grasby Mystery, bk. 2. Naperville, IL: Poisoned Pen Press, October 6, 2026. 416 pp. Paperback. ISBN 978-1-46425-790-2.
+- **MLA:** Meyrick, Denzil. *The Christmas Stocking Murders*. Frank Grasby Mystery, Book 2, Poisoned Pen Press, 6 Oct. 2026. 416 pp., ISBN 978-1464257902.
+</preformatted_citations>
+</book_club_context>
