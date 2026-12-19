@@ -37,7 +37,20 @@
       <input type="url" id="videoUrl" placeholder="https://www.youtube.com/watch?v=..." required />
       <label for="ghToken">GitHub Personal Access Token</label>
       <input type="password" id="ghToken" placeholder="github_pat_..." autocomplete="off" required />
-      <p class="hint">Saved in <code>localStorage</code> on this device only. Needs <strong>Actions: Read and write</strong> on <code>doodbleboi/sarahdrive</code>.</p>
+      <p class="hint">Saved in <code>localStorage</code>
+
+<div id="setup-guide" style="margin-top:16px;padding:14px 16px;border:1px solid #334155;border-radius:10px;background:rgba(15,23,42,0.55);font-size:0.9rem;line-height:1.5;text-align:left;">
+  <strong style="display:block;margin-bottom:8px;">First-time setup: How to get your GitHub Token</strong>
+  <ol style="margin:0;padding-left:18px;">
+    <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub Fine-Grained Token Settings</a> (or click your profile picture &rarr; <b>Settings</b> &rarr; <b>Developer settings</b> &rarr; <b>Personal access tokens</b> &rarr; <b>Fine-grained tokens</b> &rarr; <b>Generate new token</b>).</li>
+    <li>Set <b>Token name</b> to <code>Karaoke Video Downloader</code> and choose an <b>Expiration</b>.</li>
+    <li>Under <b>Repository access</b>, select <b>Only select repositories</b> and pick <code>doodbleboi/sarahdrive</code>.</li>
+    <li>Expand <b>Repository permissions</b>, find <b>Actions</b>, and change it to <b>Read and write</b>.</li>
+    <li>Click <b>Generate token</b> at the bottom, copy the <code>github_pat_...</code> string (GitHub only shows it once), and paste it into the field above.</li>
+  </ol>
+  <p style="margin:8px 0 0;opacity:0.85;">It stays saved in <code>localStorage</code> on this device only. Once saved, paste any video URL and click <b>Download &amp; Transcribe</b>, then open the <b>karaoke</b> Drive folder when the run finishes.</p>
+</div>
+ on this device only. Needs <strong>Actions: Read and write</strong> on <code>doodbleboi/sarahdrive</code>.</p>
       <button type="submit" id="submitBtn">Download &amp; Transcribe</button>
     </form>
     <div id="status" role="status" aria-live="polite"></div>
