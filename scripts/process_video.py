@@ -11,15 +11,18 @@ SCOPES = ["https://www.googleapis.com/auth/drive.file"]
 
 def download_video(video_url: str) -> Path:
     DOWNLOAD_DIR.mkdir(parents=True, exist_ok=True)
-    cmd = [
-        "yt-dlp",
+    cmd = ["yt-dlp"]
+    cookie_file = os.environ.get("YT_COOKIE_FILE")
+    if cookie_file and Path(cookie_file).exists():
+        cmd.extend(["--cookies", cookie_file])
+    cmd.extend([
         "-f", "bv*+ba/b",
         "--merge-output-format", "mp4",
         "--windows-filenames",
         "-o", str(DOWNLOAD_DIR / "%(title).80s [%(id)s].%(ext)s"),
         "--print", "after_move:filepath",
         video_url,
-    ]
+    ])
     print(f"[1/4] Downloading: {video_url}")
     res = subprocess.run(cmd, capture_output=True, text=True)
     if res.returncode != 0:

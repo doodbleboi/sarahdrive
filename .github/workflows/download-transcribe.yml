@@ -15,9 +15,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
-      - run: pip install --upgrade pip && pip install yt-dlp faster-whisper numpy google-api-python-client google-auth
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg unzip curl
+      - run: curl -fsSL https://deno.land/install.sh | sh && echo "$HOME/.deno/bin" >> "$GITHUB_PATH"
+      - run: pip install --upgrade pip && pip install -U "yt-dlp[default]" faster-whisper numpy google-api-python-client google-auth
       - env:
           GDRIVE_SERVICE_ACCOUNT_JSON: ${{ secrets.GDRIVE_SERVICE_ACCOUNT_JSON }}
           GDRIVE_FOLDER_ID: ${{ secrets.GDRIVE_FOLDER_ID }}
-        run: python scripts/process_video.py "${{ inputs.video_url }}"
+          YT_COOKIES: ${{ secrets.YT_COOKIES }}
+        run: |
+          if [ -n "$YT_COOKIES" ]; then
+            printf '%s\n' "$YT_COOKIES" | tr -d '\r' > /tmp/cookies.txt
+            export YT_COOKIE_FILE=/tmp/cookies.txt
+          fi
+          python scripts/process_video.py "${{ inputs.video_url }}"
