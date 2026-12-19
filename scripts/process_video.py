@@ -11,9 +11,21 @@ SCOPES = ["https://www.googleapis.com/auth/drive.file"]
 
 def download_video(video_url: str) -> Path:
     DOWNLOAD_DIR.mkdir(parents=True, exist_ok=True)
-    cmd = ["yt-dlp", "-f", "bv*[ext=mp4]+ba[ext=m4a]/b[ext=mp4]/bv*+ba/b", "--merge-output-format", "mp4", "--windows-filenames", "-o", str(DOWNLOAD_DIR / "%(title).80s [%(id)s].%(ext)s"), "--print", "after_move:filepath", video_url]
+    cmd = [
+        "yt-dlp",
+        "-f", "bv*+ba/b",
+        "--merge-output-format", "mp4",
+        "--windows-filenames",
+        "-o", str(DOWNLOAD_DIR / "%(title).80s [%(id)s].%(ext)s"),
+        "--print", "after_move:filepath",
+        video_url,
+    ]
     print(f"[1/4] Downloading: {video_url}")
-    res = subprocess.run(cmd, check=True, capture_output=True, text=True)
+    res = subprocess.run(cmd, capture_output=True, text=True)
+    if res.returncode != 0:
+        print("yt-dlp stdout:\n" + res.stdout, file=sys.stderr)
+        print("yt-dlp stderr:\n" + res.stderr, file=sys.stderr)
+        raise RuntimeError(f"yt-dlp exited with code {res.returncode}")
     video_path = Path([l.strip() for l in res.stdout.splitlines() if l.strip()][-1])
     print(f"      Saved: {video_path.name}")
     return video_path
