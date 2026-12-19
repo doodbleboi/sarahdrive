@@ -3,329 +3,230 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>The Christmas Stocking Murders — Book Club</title>
-
-  <!-- Browser Tab Icon (Favicon) -->
-  <link rel="icon" type="image/jpeg" href="https://raw.githubusercontent.com/doodbleboi/sarahdrive/main/dec2026book.jpg" />
-  <link rel="apple-touch-icon" href="https://raw.githubusercontent.com/doodbleboi/sarahdrive/main/dec2026book.jpg" />
-
-  <!-- Link Preview / Open Graph Tags (Discord, iMessage, Slack, Facebook, etc.) -->
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://drjeckylls.is-a.bot/" />
-  <meta property="og:title" content="The Christmas Stocking Murders — Dr. Jeckyll's Book-a-holics" />
-  <meta property="og:description" content="Dr. Jeckyll's Book-a-holics Book Club — Sunday, December 27, 2026 at 6:00 PM at Dr. Jeckyll's Beer Lab" />
-  <meta property="og:image" content="https://raw.githubusercontent.com/doodbleboi/sarahdrive/main/dec2026book.jpg" />
-
-  <!-- Twitter / X Preview Card Tags -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="The Christmas Stocking Murders — Dr. Jeckyll's Book-a-holics" />
-  <meta name="twitter:description" content="Dr. Jeckyll's Book-a-holics Book Club — Sunday, December 27, 2026 at 6:00 PM at Dr. Jeckyll's Beer Lab" />
-  <meta name="twitter:image" content="https://raw.githubusercontent.com/doodbleboi/sarahdrive/main/dec2026book.jpg" />
-
+  <title>SarahDrive — Video Downloader & Transcriber</title>
   <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
+    :root {
+      color-scheme: dark light;
+      --bg: #0f172a;
+      --card: #1e293b;
+      --border: #334155;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-hover: #0ea5e9;
+      --ok: #4ade80;
+      --err: #f87171;
     }
-
+    * { box-sizing: border-box; }
     body {
+      margin: 0;
       font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background-color: #f8fafc;
-      color: #1e293b;
-      line-height: 1.6;
-      padding: 40px 20px 140px;
+      background: var(--bg);
+      color: var(--text);
+      display: grid;
+      place-items: center;
+      min-height: 100vh;
+      padding: 1.5rem;
     }
-
-    .container {
-      max-width: 760px;
-      margin: 0 auto;
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
-      border-radius: 14px;
-      padding: 36px;
-      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
-    }
-
-    .club-tag {
-      font-size: 0.78rem;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-      color: #64748b;
-      margin-bottom: 6px;
-    }
-
-    h1 {
-      font-size: 1.85rem;
-      font-weight: 700;
-      color: #0f172a;
-      margin-bottom: 8px;
-    }
-
-    p {
-      color: #475569;
-      margin-bottom: 10px;
-    }
-
-    .subtle-note {
-      font-size: 0.85rem;
-      color: #64748b;
-      margin-bottom: 18px;
-    }
-
-    .meta-row {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 24px;
-    }
-
-    .status-badge {
-      display: inline-block;
-      font-size: 0.85rem;
-      padding: 4px 10px;
-      border-radius: 999px;
-      background: #eff6ff;
-      color: #1d4ed8;
-      border: 1px solid #bfdbfe;
-    }
-
-    /* Centered Chat Widget */
-    #chat-widget {
+    main {
       width: 100%;
-      max-width: 520px;
-      margin: 8px auto 0;
-      background: #ffffff;
-      border: 1px solid #cbd5e1;
-      border-radius: 12px;
-      box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
-      font-family: system-ui, -apple-system, sans-serif;
-      overflow: hidden;
+      max-width: 540px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 2rem;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
     }
-
-    .sample-prompts {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      padding: 10px 14px;
-      background: #f8fafc;
-      border-bottom: 1px solid #e2e8f0;
+    h1 {
+      margin: 0 0 0.35rem;
+      font-size: 1.45rem;
     }
-
-    .sample-btn {
-      font-size: 12px;
-      background: #ffffff;
-      color: #1e293b;
-      border: 1px solid #cbd5e1;
-      border-radius: 999px;
-      padding: 5px 10px;
+    p.subtitle {
+      margin: 0 0 1.5rem;
+      color: var(--muted);
+      font-size: 0.92rem;
+      line-height: 1.45;
+    }
+    label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 0.35rem;
+    }
+    input {
+      width: 100%;
+      padding: 0.7rem 0.85rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 0.95rem;
+      margin-bottom: 1.1rem;
+    }
+    input:focus {
+      outline: 2px solid var(--accent);
+      border-color: transparent;
+    }
+    .hint {
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin: -0.75rem 0 1.25rem;
+    }
+    button {
+      width: 100%;
+      padding: 0.8rem 1rem;
+      border: none;
+      border-radius: 8px;
+      background: var(--accent);
+      color: #082f49;
+      font-size: 0.98rem;
+      font-weight: 700;
       cursor: pointer;
-      text-align: left;
-      transition: background-color 0.15s ease, border-color 0.15s ease;
+      transition: background 0.15s ease;
     }
-
-    .sample-btn:hover:not(:disabled) {
-      background: #eff6ff;
-      border-color: #93c5fd;
-      color: #1d4ed8;
+    button:hover:not(:disabled) { background: var(--accent-hover); }
+    button:disabled { opacity: 0.6; cursor: not-allowed; }
+    #status {
+      margin-top: 1.25rem;
+      padding: 0.85rem 1rem;
+      border-radius: 8px;
+      background: rgba(15, 23, 42, 0.7);
+      border: 1px solid var(--border);
+      font-size: 0.9rem;
+      line-height: 1.5;
+      display: none;
     }
-
-    .sample-btn:disabled,
-    #chat-submit:disabled {
-      opacity: 0.55;
-      cursor: not-allowed;
+    #status.show { display: block; }
+    #status.ok { border-color: var(--ok); color: var(--ok); }
+    #status.err { border-color: var(--err); color: var(--err); }
+    #status a {
+      color: var(--accent);
+      text-decoration: underline;
     }
-
-    /* Top-Left Corner Book Cover Logo */
-    #corner-gif {
-      position: fixed;
-      top: 20px;
-      left: 20px;
-      width: 55px;
-      height: 55px;
-      object-fit: cover;
-      border-radius: 12px;
-      border: 2px solid #ffffff;
-      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.18);
-      z-index: 9998;
-      pointer-events: none;
+    .footer-links {
+      margin-top: 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.82rem;
     }
+    .footer-links a { color: var(--muted); text-decoration: none; }
+    .footer-links a:hover { color: var(--accent); }
   </style>
 </head>
 <body>
-  <!-- Top-Left Corner Book Cover Logo -->
-  <img
-    id="corner-gif"
-    src="https://raw.githubusercontent.com/doodbleboi/sarahdrive/main/dec2026book.jpg"
-    alt="The Christmas Stocking Murders book cover"
-  />
+  <main>
+    <h1>SarahDrive Video Processor</h1>
+    <p class="subtitle">
+      Paste a video URL to download the <code>.mp4</code>, generate a verbatim <code>.txt</code> transcript with faster-whisper, and upload both to your <strong>karaoke</strong> Google Drive folder.
+    </p>
 
-  <div class="container">
-    <div class="club-tag">Dr. Jeckyll's "Book-a-holics" Book Club · Sun, Dec 27, 2026 at 6:00 PM · Dr. Jeckyll's Beer Lab</div>
-    <h1>The Christmas Stocking Murders</h1>
-    <p>by Denzil Meyrick · Frank Grasby Mystery, Book 2</p>
-    <p class="subtle-note">'Tis the season to solve a mystery... · Historical Crime Fiction / Cozy Mystery</p>
+    <form id="processor-form">
+      <label for="videoUrl">Video URL</label>
+      <input
+        type="url"
+        id="videoUrl"
+        name="videoUrl"
+        placeholder="https://www.youtube.com/watch?v=..."
+        required
+      />
 
-    <div class="meta-row">
-      <span id="kb-status" class="status-badge">Loading...</span>
+      <label for="ghToken">GitHub Personal Access Token</label>
+      <input
+        type="password"
+        id="ghToken"
+        name="ghToken"
+        placeholder="github_pat_..."
+        autocomplete="off"
+        required
+      />
+      <p class="hint">
+        Stored locally in your browser (<code>localStorage</code>) only. Needs <strong>Actions: Read and write</strong> on <code>doodbleboi/sarahdrive</code>.
+      </p>
+
+      <button type="submit" id="submitBtn">Download &amp; Transcribe</button>
+    </form>
+
+    <div id="status" role="status" aria-live="polite"></div>
+
+    <div class="footer-links">
+      <a href="https://github.com/doodbleboi/sarahdrive/actions" target="_blank" rel="noopener">View Actions Runs</a>
+      <a href="https://drive.google.com/drive/folders/1UXnBfdLhhJywOV_B4AlyeW23ZJ4bU_E1" target="_blank" rel="noopener">Open karaoke Folder</a>
     </div>
-
-    <!-- Centered Chat Widget -->
-    <div id="chat-widget">
-      <div style="background: #0f172a; color: #ffffff; padding: 12px 16px; font-weight: 600; display: flex; justify-content: space-between; align-items: center;">
-        <span>Chatbot</span>
-        <button id="chat-toggle" type="button" aria-label="Minimize chat" style="background: none; border: none; color: #ffffff; cursor: pointer; font-size: 18px; line-height: 1; padding: 0 4px;">—</button>
-      </div>
-
-      <div id="chat-body" style="display: flex; flex-direction: column; height: 410px;">
-        <div class="sample-prompts" aria-label="Sample book club questions">
-          <button type="button" class="sample-btn" data-question="When and where is the next book club meeting?">Meeting date &amp; venue</button>
-          <button type="button" class="sample-btn" data-question="What are all the editions, publication dates, and ISBNs for The Christmas Stocking Murders?">Editions &amp; ISBNs</button>
-          <button type="button" class="sample-btn" data-question="Who narrates the unabridged audiobook and what series is this book part of?">Series &amp; audiobook</button>
-        </div>
-
-        <div id="chat-messages" style="flex: 1; padding: 14px; overflow-y: auto; font-size: 14px; line-height: 1.45; display: flex; flex-direction: column; gap: 10px;">
-          <div style="background: #f1f5f9; color: #0f172a; padding: 9px 12px; border-radius: 8px; align-self: flex-start;">
-            Ask about The Christmas Stocking Murders or click a prompt above
-          </div>
-        </div>
-
-        <form id="chat-form" style="display: flex; border-top: 1px solid #e2e8f0; padding: 8px; background: #ffffff;">
-          <input id="chat-input" type="text" placeholder="Type a question..." required style="flex: 1; border: 1px solid #cbd5e1; border-radius: 6px; padding: 8px 10px; font-size: 14px; outline: none;" />
-          <button id="chat-submit" type="submit" style="margin-left: 6px; background: #2563eb; color: #ffffff; border: none; border-radius: 6px; padding: 8px 14px; font-weight: 600; cursor: pointer;">Send</button>
-        </form>
-      </div>
-    </div>
-  </div>
+  </main>
 
   <script>
-    const PROXY_URL = "https://sarahdrive-chat.raveonette85.workers.dev";
-    let knowledgeBase = "";
-    let isBusy = false;
-    const statusBadge = document.getElementById("kb-status");
+    const OWNER = "doodbleboi";
+    const REPO = "sarahdrive";
+    const WORKFLOW_FILE = "download-transcribe.yml";
+    const BRANCH = "main";
+    const TOKEN_KEY = "sarahdrive_github_pat";
 
-    fetch("./knowledge.txt")
-      .then((res) => {
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        return res.text();
-      })
-      .then((text) => {
-        knowledgeBase = text.trim();
-        statusBadge.textContent = knowledgeBase
-          ? "Knowledge base loaded and ready"
-          : "knowledge.txt is currently empty";
-      })
-      .catch((err) => {
-        console.error("Could not load knowledge.txt:", err);
-        statusBadge.textContent = "Missing knowledge.txt in repository";
-        statusBadge.style.background = "#fef2f2";
-        statusBadge.style.color = "#b91c1c";
-        statusBadge.style.borderColor = "#fecaca";
-      });
+    const form = document.getElementById("processor-form");
+    const videoUrlInput = document.getElementById("videoUrl");
+    const ghTokenInput = document.getElementById("ghToken");
+    const submitBtn = document.getElementById("submitBtn");
+    const statusBox = document.getElementById("status");
 
-    const chatToggle = document.getElementById("chat-toggle");
-    const chatBody = document.getElementById("chat-body");
-    chatToggle.addEventListener("click", () => {
-      const isHidden = chatBody.style.display === "none";
-      chatBody.style.display = isHidden ? "flex" : "none";
-      chatToggle.textContent = isHidden ? "—" : "+";
-    });
-
-    function stripFormatting(text) {
-      return text
-        .replace(/\*\*/g, "")
-        .replace(/\*/g, "")
-        .replace(/__/g, "")
-        .replace(/`/g, "")
-        .replace(/^#{1,6}\s+/gm, "")
-        .replace(/^\s*[-+]\s+/gm, "")
-        .trim();
+    // Load saved token from localStorage
+    const savedToken = localStorage.getItem(TOKEN_KEY);
+    if (savedToken) {
+      ghTokenInput.value = savedToken;
     }
 
-    function setControlsDisabled(disabled) {
-      document.getElementById("chat-submit").disabled = disabled;
-      document.querySelectorAll(".sample-btn").forEach((b) => {
-        b.disabled = disabled;
-      });
+    function setStatus(html, type = "") {
+      statusBox.className = "show " + type;
+      statusBox.innerHTML = html;
     }
 
-    function addMessage(text, isUser) {
-      const msgDiv = document.createElement("div");
-      msgDiv.textContent = isUser ? text : stripFormatting(text);
-      msgDiv.style.padding = "9px 12px";
-      msgDiv.style.borderRadius = "8px";
-      msgDiv.style.maxWidth = "85%";
-      msgDiv.style.whiteSpace = "pre-wrap";
-      msgDiv.style.wordBreak = "break-word";
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const videoUrl = videoUrlInput.value.trim();
+      const token = ghTokenInput.value.trim();
 
-      if (isUser) {
-        msgDiv.style.background = "#2563eb";
-        msgDiv.style.color = "#ffffff";
-        msgDiv.style.alignSelf = "flex-end";
-      } else {
-        msgDiv.style.background = "#f1f5f9";
-        msgDiv.style.color = "#0f172a";
-        msgDiv.style.alignSelf = "flex-start";
-      }
+      if (!videoUrl || !token) return;
 
-      const container = document.getElementById("chat-messages");
-      container.appendChild(msgDiv);
-      container.scrollTop = container.scrollHeight;
-      return msgDiv;
-    }
+      // Save token locally so user only enters it once
+      localStorage.setItem(TOKEN_KEY, token);
 
-    const chatForm = document.getElementById("chat-form");
-    const chatInput = document.getElementById("chat-input");
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Dispatching workflow...";
+      setStatus("Sending job to GitHub Actions...");
 
-    async function askQuestion(question) {
-      const cleaned = question.trim();
-      if (!cleaned || isBusy) return;
-
-      isBusy = true;
-      setControlsDisabled(true);
-      addMessage(cleaned, true);
-      chatInput.value = "";
-      const loadingMsg = addMessage("Thinking...", false);
-
-      const plainTextKnowledge = `Respond in plain text only. Do NOT use asterisks, bolding, italics, bullet points, or Markdown formatting.\n\n${knowledgeBase}`;
+      const endpoint = `https://api.github.com/repos/${OWNER}/${REPO}/actions/workflows/${WORKFLOW_FILE}/dispatches`;
+      const actionsUrl = `https://github.com/${OWNER}/${REPO}/actions/workflows/${WORKFLOW_FILE}`;
 
       try {
-        const response = await fetch(PROXY_URL, {
+        const res = await fetch(endpoint, {
           method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ question: cleaned, knowledgeBase: plainTextKnowledge })
+          headers: {
+            "Accept": "application/vnd.github+json",
+            "Authorization": `Bearer ${token}`,
+            "Content-Type": "application/json",
+            "X-GitHub-Api-Version": "2022-11-28"
+          },
+          body: JSON.stringify({
+            ref: BRANCH,
+            inputs: { video_url: videoUrl }
+          })
         });
 
-        const data = await response.json();
-        if (response.status === 429) {
-          loadingMsg.textContent = "Too many questions at once—please wait 10–15 seconds and try again.";
-        } else if (!response.ok || data.error) {
-          loadingMsg.textContent = `Error: ${data.error || "Request failed."}`;
+        if (res.status === 204) {
+          setStatus(
+            `Workflow triggered successfully!<br><a href="${actionsUrl}" target="_blank" rel="noopener">Watch live progress in GitHub Actions →</a>`,
+            "ok"
+          );
+          videoUrlInput.value = "";
         } else {
-          loadingMsg.textContent = stripFormatting(data.reply || "No response returned.");
+          const errData = await res.json().catch(() => ({}));
+          const msg = errData.message || `HTTP ${res.status}`;
+          setStatus(`Failed to dispatch workflow: ${msg}`, "err");
         }
       } catch (err) {
-        loadingMsg.textContent = "Network error reaching the chat service.";
+        setStatus(`Network error: ${err.message}`, "err");
       } finally {
-        setTimeout(() => {
-          isBusy = false;
-          setControlsDisabled(false);
-        }, 2500);
+        submitBtn.disabled = false;
+        submitBtn.textContent = "Download & Transcribe";
       }
-    }
-
-    chatForm.addEventListener("submit", async (e) => {
-      e.preventDefault();
-      await askQuestion(chatInput.value);
-    });
-
-    document.querySelectorAll(".sample-btn").forEach((btn) => {
-      btn.addEventListener("click", async () => {
-        const sample = btn.getAttribute("data-question") || "";
-        chatInput.value = sample;
-        await askQuestion(sample);
-      });
     });
   </script>
 </body>
