@@ -1,8 +1,8 @@
-import json, os, subprocess, sys
+import os, subprocess, sys
 from pathlib import Path
 import numpy as np
 from faster_whisper import WhisperModel
-from google.oauth2 import service_account
+from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
 from googleapiclient.http import MediaFileUpload
 
@@ -35,7 +35,10 @@ def download_video(video_url: str) -> Path:
 
 def extract_pcm_audio(video_path: Path) -> np.ndarray:
     print("[2/4] Extracting 16kHz mono PCM audio...")
-    proc = subprocess.run(["ffmpeg", "-nostdin", "-threads", "0", "-i", str(video_path), "-f", "f32le", "-ac", "1", "-ar", "16000", "pipe:1"], check=True, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
+    proc = subprocess.run(
+        ["ffmpeg", "-nostdin", "-threads", "0", "-i", str(video_path), "-f", "f32le", "-ac", "1", "-ar", "16000", "pipe:1"],
+        check=True, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL
+    )
     return np.frombuffer(proc.stdout, dtype=np.float32)
 
 def transcribe_audio(audio: np.ndarray, video_path: Path) -> Path:
@@ -48,12 +51,23 @@ def transcribe_audio(audio: np.ndarray, video_path: Path) -> Path:
     return transcript_path
 
 def upload_to_drive(files: list[tuple[Path, str]]) -> None:
-    sa_json, folder_id = os.environ["GDRIVE_SERVICE_ACCOUNT_JSON"], os.environ["GDRIVE_FOLDER_ID"]
-    creds = service_account.Credentials.from_service_account_info(json.loads(sa_json), scopes=SCOPES)
+    folder_id = os.environ["GDRIVE_FOLDER_ID"]
+    creds = Credentials(
+        token=None,
+        refresh_token=os.environ["GDRIVE_REFRESH_TOKEN"],
+        token_uri="https://oauth2.googleapis.com/token",
+        client_id=os.environ["GDRIVE_CLIENT_ID"],
+        client_secret=os.environ["GDRIVE_CLIENT_SECRET"],
+        scopes=SCOPES,
+    )
     service = build("drive", "v3", credentials=creds)
     for path, mime in files:
         print(f"[4/4] Uploading {path.name}...")
-        uploaded = service.files().create(body={"name": path.name, "parents": [folder_id]}, media_body=MediaFileUpload(str(path), mimetype=mime, resumable=True), fields="id, name").execute()
+        uploaded = service.files().create(
+            body={"name": path.name, "parents": [folder_id]},
+            media_body=MediaFileUpload(str(path), mimetype=mime, resumable=True),
+            fields="id, name",
+        ).execute()
         print(f"      Uploaded: {uploaded['name']} (ID: {uploaded['id']})")
 
 if __name__ == "__main__":
