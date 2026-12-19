@@ -21,10 +21,10 @@ jobs:
       - env:
           GDRIVE_SERVICE_ACCOUNT_JSON: ${{ secrets.GDRIVE_SERVICE_ACCOUNT_JSON }}
           GDRIVE_FOLDER_ID: ${{ secrets.GDRIVE_FOLDER_ID }}
-          YT_COOKIES: ${{ secrets.YT_COOKIES }}
+          YT_COOKIES_B64: ${{ secrets.YT_COOKIES_B64 }}
         run: |
-          if [ -n "$YT_COOKIES" ]; then
-            printf '%s\n' "$YT_COOKIES" | tr -d '\r' > /tmp/cookies.txt
+          if [ -n "$YT_COOKIES_B64" ]; then
+            printf '%s' "$YT_COOKIES_B64" | base64 -d | tr -d '\r' > /tmp/cookies.txt
             export YT_COOKIE_FILE=/tmp/cookies.txt
           fi
           python scripts/process_video.py "${{ inputs.video_url }}"
